@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Installation](Installation Guide)
+- [Installation](Installation-Guide)
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Contributing](Contributing)
