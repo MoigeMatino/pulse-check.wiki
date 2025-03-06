@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Configuration](Configuration)
+- [Usage](Usage)
+- [Contributing](Contributing)
+- [FAQ](FAQ)
