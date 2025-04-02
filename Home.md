@@ -1,12 +1,24 @@
-# Welcome to PulseCheck
+# PulseCheck Wiki
 
-PulseCheck is a modern uptime monitoring and SSL certificate health tool designed to keep your websites and applications running smoothly. With real-time notifications via email, SMS, and Slack, PulseCheck ensures you're always informed about downtime, SSL expirations, and critical issues—so you can act fast and stay ahead.
+Welcome to the PulseCheck documentation! This tool monitors website uptime and SSL certificate health, providing logs and (planned) notifications to keep your services reliable.
+
+## Motivation
+
+PulseCheck ensures minimal downtime and proactive SSL management, offering a scalable solution for individuals and businesses to monitor their online presence.
 
 ## Key Features
 - **Uptime Monitoring**: Regularly check the availability of your websites and applications.
 - **SSL Health**: Monitor SSL certificate expiration and receive advance warnings.
 - **Real-Time Notifications**: Get alerts via email, SMS, or Slack.
 - **User Dashboard**: View status history, SSL expiry dates, and recent alerts.
+
+## Key Components
+
+- FastAPI: RESTful API framework.
+- SQLModel: ORM for PostgreSQL (SQLite in testing).
+- Celery & RabbitMQ: Task scheduling and queuing.
+- Socket: SSL certificate checking.
+- Notifications: Twilio, Amazon SES, Slack (planned).
 
 ## Getting Started
 - [Installation Guide](#installation)
