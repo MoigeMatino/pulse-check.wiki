@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Installation](Installation-Guide)
+- [API Reference](API-Reference)
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Contributing](Contributing)
