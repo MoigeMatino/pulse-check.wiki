@@ -2,6 +2,7 @@
 - [Installation](Installation-Guide)
 - [API Reference](API-Reference)
 - [Architecture](Architecture)
+- [Database Schema](Database-Schema)
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Contributing](Contributing)
