@@ -1,5 +1,3 @@
-# SSL Status Checking
-
 PulseCheck’s SSL monitoring tracks certificate health, logging results and notifying users of issues.
 
 ## Overview
