@@ -3,6 +3,7 @@
 - [API Reference](API-Reference)
 - [Architecture](Architecture)
 - [Database Schema](Database-Schema)
+- [SSL Status Checking](SSL-Status-Checking)
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Contributing](Contributing)
