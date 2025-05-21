@@ -4,6 +4,7 @@
 - [Architecture](Architecture)
 - [Database Schema](Database-Schema)
 - [SSL Status Checking](SSL-Status-Checking)
+- [Authentication](Authentication)
 - [Configuration](Configuration)
 - [Usage](Usage)
 - [Contributing](Contributing)
